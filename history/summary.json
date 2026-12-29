@@ -4,17 +4,17 @@
     "url": "https://app.totalfamily.io/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/app.totalfamily.io.ico",
     "slug": "total-family-app",
-    "status": "degraded",
-    "uptime": "96.93%",
-    "uptimeDay": "99.15%",
-    "uptimeWeek": "99.46%",
-    "uptimeMonth": "90.92%",
-    "uptimeYear": "96.93%",
-    "time": 544,
-    "timeDay": 369,
-    "timeWeek": 509,
-    "timeMonth": 455,
-    "timeYear": 544,
+    "status": "up",
+    "uptime": "96.92%",
+    "uptimeDay": "98.35%",
+    "uptimeWeek": "99.35%",
+    "uptimeMonth": "90.89%",
+    "uptimeYear": "96.92%",
+    "time": 543,
+    "timeDay": 333,
+    "timeWeek": 494,
+    "timeMonth": 451,
+    "timeYear": 543,
     "dailyMinutesDown": {
       "2026-10-20": 43,
       "2026-10-21": 18,
@@ -55,7 +55,7 @@
       "2026-12-24": 29,
       "2026-12-25": 6,
       "2026-12-28": 6,
-      "2026-12-29": 12
+      "2026-12-29": 24
     }
   },
   {
