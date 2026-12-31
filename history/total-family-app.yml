@@ -1,7 +1,7 @@
 url: https://app.totalfamily.io/api/health
-status: up
+status: degraded
 code: 200
-responseTime: 790
-lastUpdated: 2026-12-30T23:08:20.345Z
+responseTime: 217
+lastUpdated: 2026-12-31T12:53:07.172Z
 startTime: 2026-09-02T05:36:13.945Z
 generator: Upptime <https://github.com/upptime/upptime>
